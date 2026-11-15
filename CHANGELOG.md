@@ -5,6 +5,7 @@ Dated record of work on the People's Church of Dover website. Each entry has a r
 ## Billing period 2026-10-19 to 2026-11-18
 
 - **2026-11-07** · `CL-030` · Content — Nov 6 meeting edits: homepage reorder, "Prayer and Daily Devotional" rename, Visit removed, UCC as its own menu item, videos above What to Expect, Pastoral Needs box, ext. 3 and non-member wording on Helping Others. _Pages: Home, Menu, About, Watch, Devotional, Helping Others. Source: plan: november 6 meeting edits._
+- **2026-11-15** · `CL-031` · Content — Removed the Thursday 6:00 PM Bible Study entry from the shared weekly activities list; it no longer appears on the homepage or the Events page. _Pages: Home, Events. Source: user selection on /happening._
 
 ## Billing period 2026-09-19 to 2026-10-18
 
