@@ -41,13 +41,6 @@ export const weeklyActivities: WeeklyActivity[] = [
     time: '1 PM',
   },
   {
-    id: 3,
-    category: 'BIBLICAL LITERACY',
-    title: 'Bible Study',
-    datetime: 'Thursdays',
-    time: '6:00 PM',
-  },
-  {
     id: 5,
     category: "PEOPLE'S COMMUNITY CENTER",
     title: "Free Store, Hungry Neighborhood Meals, Children's After-School Club:   go to pcc-dover.org for more information.",

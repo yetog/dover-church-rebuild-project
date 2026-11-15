@@ -35,3 +35,4 @@ date,period,type,category,description,changelog_ref,hours,amount
 2026-10-18,2026-09-19..2026-10-18,retainer,Retainer,Monthly retainer,,,400
 2026-10-18,2026-09-19..2026-10-18,platform_cost,Platform,Lovable platform cost (included in retainer),,,25
 2026-11-07,2026-10-19..2026-11-18,work,Content,"Nov 6 meeting edits: homepage reorder, devotional rename, menu split, videos first, Pastoral Needs box, ext. 3 updates",CL-030,,
+2026-11-15,2026-10-19..2026-11-18,work,Content,"Removed Thursday 6:00 PM Bible Study from shared weekly activities list (homepage + Events page)",CL-031,,
