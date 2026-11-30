@@ -4,8 +4,8 @@
 - [x] Make desktop dropdowns open on click with accessible close behavior.
 - [x] Show the same current UCC preview on both pages, preserving prayer requests.
 - [x] Recheck desktop and phone flows and report destinations requiring church input.
-- [ ] Await official online-giving URL, congregation Facebook URL, and real newsletter PDFs before linking those destinations.
-- [ ] Await real sermon video IDs and confirmation of the dedicated prayer-request email before replacing external/placeholder details. Prayer requests currently go to the church office.
+- [ ] Await congregation Facebook URL and real newsletter PDFs; PayPal giving destination is confirmed.
+- [x] Video playlists are embedded and prayer requests use the confirmed pastor@pcd-dover.org address.
 - [x] Remove the former moderator's name/photo while retaining a vacant slot; promote meditation navigation, fix Visit and prayer links, remove duplicate About text, and share a three-day UCC preview across both pages.
 - [ ] Church coordination: resolve the Lauren Daigle video copyright claim; confirm launch timing.
 - [x] Homepage shows one wide devotional card (Read Full Devotion + Meditation & Prayer buttons); Meditation page keeps three cards.
@@ -23,10 +23,11 @@
 - [x] Nov 6 meeting edits (homepage order, devotional rename, menu split, videos first, Pastoral Needs, ext. 3)
 - [ ] Newsletter via ChurchTrac — waiting on a sample share link or embed code from the church
 - [ ] Full user-flow QA on desktop and phone (every menu path, page, and button).
-- [ ] Form mailbox check: contact form and prayer link open the visitor's email app to office@pcd-dover.org; newsletter sign-ups are saved with no mailbox notified; pastor shown as both pastor@ and gdhodge@pcd-dover.org; Helping Others "Call the Church Office" dials ext. 3.
+- [ ] Full form mailbox review: contact and prayer mail-app destinations were tested to pastor@pcd-dover.org; newsletter sign-ups are saved without mailbox notices. Office extension 3 is confirmed.
 - [ ] Direct link check: every internal and outside link opens the right place.
 - [x] Saved newsletter email addresses can no longer be read through the site.
 - [x] Forms and prayer requests addressed to pastor@pcd-dover.org through the visitor's mail app.
 - [ ] Domain setup: pcd-dover.org and www still point at the old host; DNS records must be changed at the domain provider, then publish.
 - [ ] Automatic form delivery and newsletter sign-up notices to pastor@pcd-dover.org: waits on the email sending domain being set up.
-- [ ] Awaiting answers: pastor's About-page email (using pastor@) and office phone extension (using ext. 3).
+- [x] Pastor's About-page email confirmed as pastor@pcd-dover.org and office phone confirmed as extension 3.
+- [x] Expand November invoice work descriptions, include separately dated Nov 30 updates, and remove the client-dependency section.

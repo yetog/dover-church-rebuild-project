@@ -4,11 +4,14 @@ Dated record of work on the People's Church of Dover website. Each entry has a r
 
 ## Billing period 2026-11-19 to 2026-12-18
 
+- **2026-11-30** · `CL-036` · Admin — Expanded the November invoice into individual website and advisory outcomes, added a clearly dated November 30 progress update without moving work between billing periods, and removed the client-dependency section from the invoice. _Pages: Invoice records. Source: chat correction._
 - **2026-11-30** · `CL-033` · Fix — Contact form and prayer requests now open an email addressed to pastor@pcd-dover.org; About page shows the same pastor address; saved newsletter sign-up addresses can no longer be read through the site. _Pages: Contact, Devotional, About, Newsletter. Source: chat request._
 - **2026-11-30** · `CL-032` · Admin — Prepared the Oct 19 – Nov 18 invoice, confirmed the Lovable cost from its invoice, and recorded next steps: user-flow QA, form mailbox check, link check. _Pages: Repo. Source: plan: november invoice._
 
 ## Billing period 2026-10-19 to 2026-11-18
 
+- **2026-11-15** · `CL-035` · Admin — Assessed visitor-question AI assistant feasibility, privacy and pastoral guardrails, costs and maintenance in discussion; no assistant was implemented. _Pages: Advisory only. Source: dated chat Nov 15; backfilled Nov 30._
+- **2026-11-07** · `CL-034` · Admin — Researched weekly newsletter publication using JPEG/PDF uploads or a public ChurchTrac share/embed link; no integration was implemented. _Pages: Newsletter research only. Source: archived Nov 6 meeting plan and follow-up; backfilled Nov 30._
 - **2026-11-07** · `CL-030` · Content — Nov 6 meeting edits: homepage reorder, "Prayer and Daily Devotional" rename, Visit removed, UCC as its own menu item, videos above What to Expect, Pastoral Needs box, ext. 3 and non-member wording on Helping Others. _Pages: Home, Menu, About, Watch, Devotional, Helping Others. Source: plan: november 6 meeting edits._
 - **2026-11-15** · `CL-031` · Content — Removed the Thursday 6:00 PM Bible Study entry from the shared weekly activities list; it no longer appears on the homepage or the Events page. _Pages: Home, Events. Source: user selection on /happening._
 
@@ -54,7 +57,6 @@ Dated record of work on the People's Church of Dover website. Each entry has a r
 
 - Official congregation Facebook URL
 - Real newsletter PDFs
-- Confirm prayer request email (currently church office)
 - Resolve Lauren Daigle YouTube copyright claim
 - Confirm launch timing and publish
 

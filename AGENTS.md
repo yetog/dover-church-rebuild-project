@@ -6,3 +6,4 @@
 - Point every link that opens video content at one shared value instead of per-page URLs, so the whole site retargets from a single edit.
 - Route every form and prayer-request link through one shared destination value instead of per-component addresses, so the recipient changes in a single edit.
 - Record each completed change in CHANGELOG.md and billing/ledger.csv, so audits and invoices trace to work.
+- Keep invoice work filtered to its ledger period and label later progress separately, so invoice revisions never backdate or double-count completed work.

@@ -43,7 +43,7 @@ for cat in sorted(by_cat):
         h = f" · {r['hours']}h" if r["hours"] else ""
         md.append(f"- {r['date']} — {r['description']} ({r['changelog_ref']}{h})")
     md.append("")
-if cfg.get("open_items"):
+if cfg.get("invoice_include_open_items", False) and cfg.get("open_items"):
     md += ["## Waiting on client", ""] + [f"- {i}" for i in cfg["open_items"]] + [""]
 md += ["Full detail: see CHANGELOG.md and billing/ledger.csv."]
 out = root / f"billing/invoices/{e.isoformat()}.md"
