@@ -2,13 +2,15 @@
   "client": "People's Church of Dover",
   "retainer": 400,
   "platform_name": "Lovable",
-  "platform_cost": 25,
-  "platform_cost_placeholder": true,
+  "platform_cost": 27,
+  "platform_cost_placeholder": false,
   "billing_day": 18,
   "open_items": [
     "Official congregation Facebook URL",
-    "Real newsletter PDFs",
+    "Newsletter via ChurchTrac: sample share link or embed code",
     "Confirm prayer request email (currently church office)",
+    "Confirm the pastor's public email (pastor@ or gdhodge@pcd-dover.org)",
+    "Confirm which phone extension reaches the church office (site dials ext. 3)",
     "Resolve Lauren Daigle YouTube copyright claim",
     "Confirm launch timing and publish"
   ]

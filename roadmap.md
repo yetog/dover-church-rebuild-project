@@ -19,6 +19,10 @@
 - [x] Give page links to PayPal with QR code; Events page shows Upcoming and weekly lists.
 - [x] Church tab icon and share image; photo banners on every subpage; About jump bar, faith cards, visit call to action; removed placeholder budget chart from Give.
 - [x] Audit trail (CHANGELOG.md), billing ledger, 2026-10-18 invoice backup, billing spreadsheet, reusable project-audit-billing skill.
-- [ ] Confirm actual Lovable monthly cost (placeholder $25 in billing/config.json).
+- [x] Lovable monthly cost confirmed from its invoice ($27.00: Pro $25.00 + tax); 2026-11-18 invoice prepared.
 - [x] Nov 6 meeting edits (homepage order, devotional rename, menu split, videos first, Pastoral Needs, ext. 3)
 - [ ] Newsletter via ChurchTrac — waiting on a sample share link or embed code from the church
+- [ ] Full user-flow QA on desktop and phone (every menu path, page, and button).
+- [ ] Form mailbox check: contact form and prayer link open the visitor's email app to office@pcd-dover.org; newsletter sign-ups are saved with no mailbox notified; pastor shown as both pastor@ and gdhodge@pcd-dover.org; Helping Others "Call the Church Office" dials ext. 3.
+- [ ] Direct link check: every internal and outside link opens the right place.
+- [ ] Tighten who can read saved newsletter email addresses (flagged by the security check).
