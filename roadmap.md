@@ -25,4 +25,8 @@
 - [ ] Full user-flow QA on desktop and phone (every menu path, page, and button).
 - [ ] Form mailbox check: contact form and prayer link open the visitor's email app to office@pcd-dover.org; newsletter sign-ups are saved with no mailbox notified; pastor shown as both pastor@ and gdhodge@pcd-dover.org; Helping Others "Call the Church Office" dials ext. 3.
 - [ ] Direct link check: every internal and outside link opens the right place.
-- [ ] Tighten who can read saved newsletter email addresses (flagged by the security check).
+- [x] Saved newsletter email addresses can no longer be read through the site.
+- [x] Forms and prayer requests addressed to pastor@pcd-dover.org through the visitor's mail app.
+- [ ] Domain setup: pcd-dover.org and www still point at the old host; DNS records must be changed at the domain provider, then publish.
+- [ ] Automatic form delivery and newsletter sign-up notices to pastor@pcd-dover.org: waits on the email sending domain being set up.
+- [ ] Awaiting answers: pastor's About-page email (using pastor@) and office phone extension (using ext. 3).

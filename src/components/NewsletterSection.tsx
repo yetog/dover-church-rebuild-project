@@ -34,7 +34,7 @@ const NewsletterSection = () => {
     setSubmitting(false);
 
     if (insertError) {
-      setError('Something went wrong. Please try again, or email the church office at office@pcd-dover.org.');
+      setError('Something went wrong. Please try again, or email pastor@pcd-dover.org.');
       return;
     }
     setSubmitted(true);

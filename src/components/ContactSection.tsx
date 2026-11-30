@@ -4,6 +4,7 @@ import { Textarea } from "@/components/ui/textarea";
 import { MapPin, Phone, Mail, Clock, Youtube } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { VIDEO_CHANNEL_URL } from '@/lib/videoLinks';
+import { formsMailto } from '@/lib/contact';
 
 const ContactSection = () => {
   const sendMessage = (event: React.FormEvent<HTMLFormElement>) => {
@@ -14,7 +15,7 @@ const ContactSection = () => {
     const subject = String(data.get('subject') || '').trim();
     const message = String(data.get('message') || '').trim();
     const body = `${message}\n\nFrom: ${name} (${email})`;
-    window.location.href = `mailto:office@pcd-dover.org?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    window.location.href = formsMailto(subject, body);
   };
   return (
     <section id="contact" className="bg-white dark:bg-[#1a0a17]">
@@ -167,7 +168,7 @@ const ContactSection = () => {
               >
                 Open Email to Send
               </Button>
-              <p className="text-sm text-church-600 dark:text-white">Your email app will open with your message ready to send.</p>
+              <p className="text-sm text-church-600 dark:text-white">Your email app will open with your message ready to send to the pastor.</p>
             </form>
           </div>
         </div>

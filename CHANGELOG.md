@@ -4,6 +4,7 @@ Dated record of work on the People's Church of Dover website. Each entry has a r
 
 ## Billing period 2026-11-19 to 2026-12-18
 
+- **2026-11-30** · `CL-033` · Fix — Contact form and prayer requests now open an email addressed to pastor@pcd-dover.org; About page shows the same pastor address; saved newsletter sign-up addresses can no longer be read through the site. _Pages: Contact, Devotional, About, Newsletter. Source: chat request._
 - **2026-11-30** · `CL-032` · Admin — Prepared the Oct 19 – Nov 18 invoice, confirmed the Lovable cost from its invoice, and recorded next steps: user-flow QA, form mailbox check, link check. _Pages: Repo. Source: plan: november invoice._
 
 ## Billing period 2026-10-19 to 2026-11-18

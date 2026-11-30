@@ -3,6 +3,7 @@ import React from 'react';
 import { Card, CardContent } from "@/components/ui/card";
 import DailyDevotionalSection from '@/components/DailyDevotionalSection';
 
+import { FORMS_EMAIL, formsMailto } from '@/lib/contact';
 const MeditationSection = () => {
   const prayerRequests = [
     "For those suffering from illness and their caregivers",
@@ -40,8 +41,8 @@ const MeditationSection = () => {
               <div className="mt-6 pt-4 border-t border-church-100">
                 <p className="text-sm text-church-600">
                   To submit a prayer request, please contact the church office at (302) 674-4177 or email 
-                  <a href="mailto:office@pcd-dover.org?subject=Prayer%20Request" className="text-church-700 hover:text-church-900 underline ml-1">
-                    office@pcd-dover.org
+                  <a href={formsMailto('Prayer Request')} className="text-church-700 hover:text-church-900 underline ml-1">
+                    {FORMS_EMAIL}
                   </a>
                 </p>
               </div>
