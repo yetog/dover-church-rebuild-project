@@ -4,6 +4,7 @@ import Footer from '@/components/Footer';
 import PageHeader from '@/components/PageHeader';
 import newsletterBanner from '@/assets/stock/choir.jpg';
 import NewsletterSection from '@/components/NewsletterSection';
+import NewsletterIssuePreview from '@/components/NewsletterIssuePreview';
 
 const Newsletter = () => {
   return (
@@ -17,6 +18,7 @@ const Newsletter = () => {
         imageAlt="Church choir singing"
       />
       <main className="flex-1">
+        <NewsletterIssuePreview />
         <NewsletterSection />
       </main>
       <Footer />

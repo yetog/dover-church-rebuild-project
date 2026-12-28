@@ -2,6 +2,10 @@
 
 Dated record of work on the People's Church of Dover website. Each entry has a reference (CL-###) used in billing/ledger.csv and invoice summaries. Dates marked *(est.)* come from git activity, not an archived plan.
 
+## Billing period 2026-12-19 to 2027-01-18
+
+- **2026-12-28** · `CL-037` · Design — Added a text-only Christmas Eve newsletter layout preview from the supplied email on the Newsletter page, excluding personal forwarding details and recipient-specific links; subscription form unchanged. Weekly upload and email-forwarding automation are not implemented. _Pages: Newsletter. Source: chat request._
+
 ## Billing period 2026-11-19 to 2026-12-18
 
 - **2026-11-30** · `CL-036` · Admin — Expanded the November invoice into individual website and advisory outcomes, added a clearly dated November 30 progress update without moving work between billing periods, and removed the client-dependency section from the invoice. _Pages: Invoice records. Source: chat correction._

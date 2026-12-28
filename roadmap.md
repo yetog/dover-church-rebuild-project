@@ -21,7 +21,8 @@
 - [x] Audit trail (CHANGELOG.md), billing ledger, 2026-10-18 invoice backup, billing spreadsheet, reusable project-audit-billing skill.
 - [x] Lovable monthly cost confirmed from its invoice ($27.00: Pro $25.00 + tax); 2026-11-18 invoice prepared.
 - [x] Nov 6 meeting edits (homepage order, devotional rename, menu split, videos first, Pastoral Needs, ext. 3)
-- [ ] Newsletter via ChurchTrac — waiting on a sample share link or embed code from the church
+- [x] Add a text-only Christmas Eve newsletter layout preview from the supplied ChurchTrac email to the Newsletter page; keep the subscription form.
+- [ ] Weekly newsletter publishing: choose manual uploads or email forwarding with review; uploading and automatic email receiving are not implemented.
 - [ ] Full user-flow QA on desktop and phone (every menu path, page, and button).
 - [ ] Full form mailbox review: contact and prayer mail-app destinations were tested to pastor@pcd-dover.org; newsletter sign-ups are saved without mailbox notices. Office extension 3 is confirmed.
 - [ ] Direct link check: every internal and outside link opens the right place.
