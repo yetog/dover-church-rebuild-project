@@ -35,12 +35,17 @@ date,period,type,category,description,changelog_ref,hours,amount
 2026-10-18,2026-09-19..2026-10-18,retainer,Retainer,Monthly retainer,,,400
 2026-10-18,2026-09-19..2026-10-18,platform_cost,Platform,Lovable platform cost (included in retainer),,,25
 2026-11-07,2026-10-19..2026-11-18,work,Content,"Nov 6 meeting edits: homepage reorder, devotional rename, menu split, videos first, Pastoral Needs box, ext. 3 updates",CL-030,,
-2026-11-15,2026-10-19..2026-11-18,work,Content,"Removed Thursday 6:00 PM Bible Study from shared weekly activities list (homepage + Events page)",CL-031,,
+2026-11-15,2026-10-19..2026-11-18,work,Content,Removed Thursday 6:00 PM Bible Study from shared weekly activities list (homepage + Events page),CL-031,,
 2026-11-18,2026-10-19..2026-11-18,retainer,Retainer,Monthly retainer,,,400
 2026-11-18,2026-10-19..2026-11-18,platform_cost,Platform,"Lovable platform cost (included in retainer; Lovable invoice E2B5ED61-0024, Pro $25.00 + $2.00 tax)",,,27
 2026-11-30,2026-11-19..2026-12-18,work,Admin,"Prepared Oct 19 - Nov 18 invoice; confirmed Lovable cost; recorded QA, form and link check next steps",CL-032,,
-2026-11-30,2026-11-19..2026-12-18,work,Fix,"Forms and prayer requests addressed to pastor@pcd-dover.org; one pastor email site-wide; newsletter sign-up addresses locked down",CL-033,,
-2026-11-07,2026-10-19..2026-11-18,work,Admin,"Newsletter publication research: JPEG/PDF uploads or ChurchTrac share/embed link; no integration built (backfilled Nov 30)",CL-034,,
+2026-11-30,2026-11-19..2026-12-18,work,Fix,Forms and prayer requests addressed to pastor@pcd-dover.org; one pastor email site-wide; newsletter sign-up addresses locked down,CL-033,,
+2026-11-07,2026-10-19..2026-11-18,work,Admin,Newsletter publication research: JPEG/PDF uploads or ChurchTrac share/embed link; no integration built (backfilled Nov 30),CL-034,,
 2026-11-15,2026-10-19..2026-11-18,work,Admin,"Visitor AI assistant feasibility, safety, privacy, cost and maintenance discussion; no assistant built (backfilled Nov 30)",CL-035,,
-2026-11-30,2026-11-19..2026-12-18,work,Admin,"Expanded November invoice outcomes; separated Nov 30 updates; removed client-dependency section",CL-036,,
-2026-12-28,2026-12-19..2027-01-18,work,Design,"Christmas Eve newsletter text-only layout preview from supplied email; personal forwarding details removed; weekly publishing automation not implemented",CL-037,,
+2026-11-30,2026-11-19..2026-12-18,work,Admin,Expanded November invoice outcomes; separated Nov 30 updates; removed client-dependency section,CL-036,,
+2026-12-28,2026-12-01..2026-12-31,work,Design,Christmas Eve newsletter text-only layout preview from supplied email; personal forwarding details removed; weekly publishing automation not implemented,CL-037,,
+2026-12-14,2026-12-01..2026-12-31,work,Admin,Added Lovable development-server tooling (date from Git commit adf9ae0; no new visitor-facing feature),CL-038,,
+2026-12-31,2026-12-01..2026-12-31,retainer,Retainer,Calendar December monthly retainer,,,400
+2026-12-31,2026-12-01..2026-12-31,platform_cost,Platform,"Included Lovable cost; paid invoice E2B5ED61-0026 dated Dec 28, 2026",,,27
+2027-01-02,2026-12-19..2027-01-18,work,Admin,Prepared calendar December invoice and billing workbook; verified paid Lovable invoice; January preparation excluded from December work,CL-039,,
+2027-01-02,2026-12-19..2027-01-18,work,Content,"Soul Food issue in original email layout; private forwarding details removed; original images blocked by ChurchTrac, pending image files",CL-040,,

@@ -4,7 +4,17 @@ Dated record of work on the People's Church of Dover website. Each entry has a r
 
 ## Billing period 2026-12-19 to 2027-01-18
 
+- **2027-01-02** · `CL-040` · Content — Added Soul Food in the supplied email’s original layout and wording; removed personal forwarding details and recipient-specific links. ChurchTrac returned 403 for all five image requests, so images are omitted with a notice pending supplied image files. Previous Christmas Eve preview remains available. _Pages: Newsletter. Source: chat request._
+
+- **2027-01-02** · `CL-039` · Admin — Prepared the calendar December invoice and billing workbook; verified paid Lovable invoice E2B5ED61-0026 ($27). January preparation is not billed as December work. _Pages: Invoice records. Source: chat request._
+
+## Calendar December invoice period 2026-12-01 to 2026-12-31
+
+Calendar December is the requested invoice exception; CL-037 is assigned here once rather than counted again in the regular Dec 19–Jan 18 period. Earlier invoices and work dates are unchanged.
+
 - **2026-12-28** · `CL-037` · Design — Added a text-only Christmas Eve newsletter layout preview from the supplied email on the Newsletter page, excluding personal forwarding details and recipient-specific links; subscription form unchanged. Weekly upload and email-forwarding automation are not implemented. _Pages: Newsletter. Source: chat request._
+
+- **2026-12-14** *(est.)* · `CL-038` · Admin — Added Lovable development-server tooling; no new visitor-facing feature. _Pages: Development environment. Source: Git commit adf9ae0._
 
 ## Billing period 2026-11-19 to 2026-12-18
 

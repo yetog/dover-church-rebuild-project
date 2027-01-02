@@ -32,3 +32,9 @@
 - [ ] Automatic form delivery and newsletter sign-up notices to pastor@pcd-dover.org: waits on the email sending domain being set up.
 - [x] Pastor's About-page email confirmed as pastor@pcd-dover.org and office phone confirmed as extension 3.
 - [x] Expand November invoice work descriptions, include separately dated Nov 30 updates, and remove the client-dependency section.
+
+## Current invoice and newsletter request
+
+- [x] Prepare calendar December 1–31 invoice and billing workbook with verified $27 Lovable cost included in the $400 retainer; do not double-count December 28 work.
+- [x] Add the supplied Soul Food issue in its original email layout and wording; remove personal forwarding details and recipient-specific links.
+- [ ] Restore the five Soul Food images when original image files are supplied; ChurchTrac blocks all five downloads with HTTP 403.
